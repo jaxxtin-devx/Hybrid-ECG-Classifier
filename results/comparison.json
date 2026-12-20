@@ -1,0 +1,38 @@
+[
+  {
+    "model": "cnn_only",
+    "accuracy": 0.97,
+    "precision_normal": 1.0,
+    "recall_normal": 0.9615,
+    "f1_normal": 0.9804,
+    "precision_arrhythmic": 0.88,
+    "recall_arrhythmic": 1.0,
+    "f1_arrhythmic": 0.9362,
+    "macro_f1": 0.9583,
+    "inference_ms_per_sample": 0.0634
+  },
+  {
+    "model": "cnn_rnn",
+    "accuracy": 0.9925,
+    "precision_normal": 1.0,
+    "recall_normal": 0.9904,
+    "f1_normal": 0.9952,
+    "precision_arrhythmic": 0.967,
+    "recall_arrhythmic": 1.0,
+    "f1_arrhythmic": 0.9832,
+    "macro_f1": 0.9892,
+    "inference_ms_per_sample": 0.0998
+  },
+  {
+    "model": "cnn_transformer",
+    "accuracy": 0.995,
+    "precision_normal": 0.9952,
+    "recall_normal": 0.9984,
+    "f1_normal": 0.9968,
+    "precision_arrhythmic": 0.9943,
+    "recall_arrhythmic": 0.983,
+    "f1_arrhythmic": 0.9886,
+    "macro_f1": 0.9927,
+    "inference_ms_per_sample": 0.1589
+  }
+]

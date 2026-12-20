@@ -1,0 +1,4 @@
+model,accuracy,precision_normal,recall_normal,f1_normal,precision_arrhythmic,recall_arrhythmic,f1_arrhythmic,macro_f1,inference_ms_per_sample
+cnn_only,0.97,1.0,0.9615,0.9804,0.88,1.0,0.9362,0.9583,0.0634
+cnn_rnn,0.9925,1.0,0.9904,0.9952,0.967,1.0,0.9832,0.9892,0.0998
+cnn_transformer,0.995,0.9952,0.9984,0.9968,0.9943,0.983,0.9886,0.9927,0.1589
